@@ -10,6 +10,7 @@
 
 # Ignore Visual Studio Code settings
 .vscode/
+.vs/
 
 # Ignore NuGet packages
 *.nupkg
